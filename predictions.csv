@@ -1,0 +1,16 @@
+filename,final_prediction,final_confidence,decision_source,mobilenet_pred,mobilenet_conf,yolo_top_detection,yolo_top_conf,total_latency_ms
+media_1796758951116_97a9bb92.jpg,Drone,0.9978,MobileNetV3-Large (no YOLO Bird/Drone box),Drone,0.9978,none,0.0000,277.51
+media_1796758951135_dd19aec6.jpg,Drone,0.8937,Agreed (YOLOv8n + MobileNetV3),Drone,0.9919,airplane,0.7955,118.35
+media_1796758951042_031bba39.jpg,Bird,0.9997,MobileNetV3-Large (no YOLO Bird/Drone box),Bird,0.9997,none,0.0000,211.08
+media_1796758951047_90780b15.jpg,Drone,0.8632,Agreed (YOLOv8n + MobileNetV3),Drone,0.9999,airplane,0.7265,163.41
+media_1796758951049_05b0adec.jpg,Bird,0.5588,MobileNetV3-Large (no YOLO Bird/Drone box),Bird,0.5588,none,0.0000,121.18
+media_1796758951045_9ecb05de.jpg,Drone,0.8837,Clash → MobileNetV3-Large,Drone,0.8837,bird,0.3157,128.97
+media_1796758951049_bb639898.jpg,Drone,0.7114,Agreed (YOLOv8n + MobileNetV3),Drone,0.9710,airplane,0.4518,118.31
+media_1796758951051_81b08ec4.jpg,Drone,0.5736,Agreed (YOLOv8n + MobileNetV3),Drone,0.7247,kite,0.4225,111.32
+media_1796758951057_ff2ba709.jpg,Bird,0.7721,MobileNetV3-Large (no YOLO Bird/Drone box),Bird,0.7721,car,0.6769,158.97
+media_1796758951067_8de9da25.jpg,Drone,0.9881,MobileNetV3-Large (no YOLO Bird/Drone box),Drone,0.9881,none,0.0000,162.92
+media_1796758951069_f13a1854.jpg,Drone,0.8070,Agreed (YOLOv8n + MobileNetV3),Drone,0.8678,airplane,0.7462,81.00
+media_1796758951071_494c34b9.png,Bird,0.9259,Clash → MobileNetV3-Large,Bird,0.9259,airplane,0.8634,148.27
+media_1796758951049_93e9d447.png,Bird,0.9212,Agreed (YOLOv8n + MobileNetV3),Bird,0.9991,bird,0.8432,212.77
+media_1796758951112_4b70bc22.jpg,Drone,0.8532,Agreed (YOLOv8n + MobileNetV3),Drone,0.9477,airplane,0.7587,118.17
+media_1796758951229_d8f12c76.jpg,Bird,0.8025,Agreed (YOLOv8n + MobileNetV3),Bird,0.9321,bird,0.6728,89.73
